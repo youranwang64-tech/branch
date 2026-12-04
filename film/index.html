@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Explore another possibility. Watch the BRANCH website showcase by PARALLAX in 4K.">
+  <title>BRANCH — The film</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#fff;color:#111;font-family:Arial,Helvetica,sans-serif}main{max-width:1440px;margin:auto;padding:28px clamp(18px,4vw,64px) 32px}header{display:flex;align-items:baseline;gap:12px;margin:0 0 24px}.brand{font-size:26px;font-weight:750;letter-spacing:-1.2px}.by{font-size:14px;color:#666}h1{font-size:clamp(24px,3vw,38px);font-weight:400;letter-spacing:-1px;margin:0 0 24px}video{display:block;width:100%;aspect-ratio:16/9;background:#fff;border:1px solid #e7e7e7}nav{display:flex;align-items:center;gap:16px;justify-content:space-between;flex-wrap:wrap;margin-top:20px}a{color:inherit;text-underline-offset:4px;font-size:16px}.download{padding:12px 18px;background:#111;color:#fff;text-decoration:none}.meta{font-size:16px;color:#666}details{margin-top:32px;padding-top:18px;border-top:1px solid #e7e7e7;font-size:14px;line-height:1.65;color:#666}summary{cursor:pointer}details a{font-size:14px}.error{display:none;color:#333;line-height:1.6}footer{padding-top:24px}@media(max-width:600px){main{padding-top:22px}header{margin-bottom:28px}h1{margin-bottom:20px}.download{width:100%;text-align:center}nav{gap:20px}}
+  </style>
+</head>
+<body>
+<main>
+  <header><span class="brand">branch</span><span class="by">by PARALLAX</span></header>
+  <h1>Explore another possibility.</h1>
+  <video controls playsinline preload="metadata" poster="poster.jpg" aria-label="BRANCH website showcase film">
+    <source src="branch-showcase-v7-4k.mp4" type="video/mp4">
+    Your browser cannot play this video. Please use the download link below.
+  </video>
+  <p class="error" role="status">The video could not load. Please try the download link below.</p>
+  <nav aria-label="Film links"><span class="meta">4K · 1 min 34 sec</span><a class="download" href="branch-showcase-v7-4k.mp4" download="BRANCH_Showcase_v7_4K.mp4">Download the film</a></nav>
+  <footer><a href="../">Visit BRANCH</a></footer>
+  <details><summary>Credits</summary><p>BRANCH by PARALLAX. A noncommercial educational showcase, with AI-assisted implementation. The life shown in the film is a demonstration record.</p><p>HALOFLUX by Ryder191 — <a href="https://github.com/Ryder191/haloflux">source</a> · <a href="HALOFLUX-LICENSE.txt">PolyForm Noncommercial 1.0.0</a>.<br>Raleway — <a href="Raleway-OFL.txt">SIL Open Font License</a>.<br>Three.js contributors — MIT. MiroFish / 666ghj — adapted graph helpers, AGPL-3.0. <a href="../PROVENANCE.md">Project source notes</a>.<br>Homepage composition reference: Mariusz Mitkow / MachinaFusion. Music supplied for this project.</p></details>
+</main>
+<script>document.querySelector('video').addEventListener('error',()=>{document.querySelector('.error').style.display='block'});document.querySelector('source').addEventListener('error',()=>{document.querySelector('.error').style.display='block'});</script>
+</body>
+</html>
